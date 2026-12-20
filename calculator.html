@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Construction Cost Calculator | Real Capital Builders Jaipur</title>
+    <meta name="description" content="Calculate your building estimation instantly. Our smart calculator scans current market rates in Jaipur for cement, steel, bricks, and labor costs.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css?v=6">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="index.html" class="header__logo">
+                <img src="img/logo-rcb.png" alt="Logo" class="logo-img">
+                <span class="logo-text">Real Capital Builders</span>
+            </a>
+            <nav class="header__nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Home</a></li>
+                    <li><a href="about.html" class="nav__link">About Us</a></li>
+                    <li><a href="portfolio.html" class="nav__link">All Properties</a></li>
+                    <li><a href="calculator.html" class="nav__link nav__link--new active">Cost Calculator</a></li>
+                    <li><a href="contact.html" class="nav__link">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="calculator.html" class="btn btn--primary header__cta">Book Free Consultation</a>
+            <button class="header__menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+                <i data-lucide="menu" class="menu-icon"></i>
+                <i data-lucide="x" class="close-icon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- CALC BANNER -->
+    <section class="calc-hero section section--dark" style="padding-top:140px; padding-bottom:40px;">
+        <div class="container text-center">
+            <div class="section__label reveal">
+                <span class="label-line"></span>
+                FREE ESTIMATION TOOL
+            </div>
+            <h1 class="section__title reveal">
+                Calculate Cost <span class="text-accent">Now</span>
+            </h1>
+            <p class="section__subtitle reveal">
+                Our smart estimation calculator gives you accurate, instant, and easy-to-understand cost assessments, designed specifically for Jaipur, Rajasthan.
+            </p>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE CALC SECTION -->
+    <section class="calculator-section section">
+        <div class="container">
+            <div class="calc-container">
+                <!-- Progress bar -->
+                <div class="calc-progress">
+                    <div class="progress-step active" data-step="1">1. Brand</div>
+                    <div class="progress-step" data-step="2">2. Materials</div>
+                    <div class="progress-step" data-step="3">3. Options</div>
+                    <div class="progress-step" data-step="4">4. Location & Size</div>
+                    <div class="progress-step" data-step="5">5. Estimate</div>
+                </div>
+
+                <div class="calc-steps-wrapper">
+                    <!-- Step 1: Cement Brand Selection -->
+                    <div class="calc-step-pane active" id="step-pane-1">
+                        <h3>Select Preferred Cement Brand</h3>
+                        <p class="step-desc">Choose the brand of cement to use for concrete structural foundation and wall masonry.</p>
+                        <div class="brand-options-grid">
+                            <label class="brand-card">
+                                <input type="radio" name="cement_brand" value="Ultratech" checked>
+                                <span class="brand-card-inner">
+                                    <span class="brand-name">Ultratech</span>
+                                    <span class="brand-desc">Premium Strength</span>
+                                </span>
+                            </label>
+                            <label class="brand-card">
+                                <input type="radio" name="cement_brand" value="Ambuja">
+                                <span class="brand-card-inner">
+                                    <span class="brand-name">Ambuja</span>
+                                    <span class="brand-desc">Giant Strength</span>
+                                </span>
+                            </label>
+                            <label class="brand-card">
+                                <input type="radio" name="cement_brand" value="JK">
+                                <span class="brand-card-inner">
+                                    <span class="brand-name">JK Cement</span>
+                                    <span class="brand-desc">Super Strength</span>
+                                </span>
+                            </label>
+                            <label class="brand-card">
+                                <input type="radio" name="cement_brand" value="Wonder">
+                                <span class="brand-card-inner">
+                                    <span class="brand-name">Wonder</span>
+                                    <span class="brand-desc">Ek Perfect Shuruaat</span>
+                                </span>
+                            </label>
+                            <label class="brand-card">
+                                <input type="radio" name="cement_brand" value="Shree">
+                                <span class="brand-card-inner">
+                                    <span class="brand-name">Shree Cement</span>
+                                    <span class="brand-desc">Reliable Strength</span>
+                                </span>
+                            </label>
+                            <label class="brand-card">
+                                <input type="radio" name="cement_brand" value="ACC">
+                                <span class="brand-card-inner">
+                                    <span class="brand-name">ACC</span>
+                                    <span class="brand-desc">Heritage Builder</span>
+                                </span>
+                            </label>
+                        </div>
+                        <div class="step-actions">
+                            <button class="btn btn--primary next-step-btn" data-next="2">Next Step <i data-lucide="arrow-right"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Material Items -->
+                    <div class="calc-step-pane" id="step-pane-2">
+                        <h3>Select Construction Materials & Services</h3>
+                        <p class="step-desc">Select which elements are included in your budget calculation estimation.</p>
+                        <div class="materials-options-grid">
+                            <label class="material-checkbox-card">
+                                <input type="checkbox" name="materials" value="steel" checked>
+                                <span class="checkbox-inner">
+                                    <i data-lucide="shield"></i>
+                                    <strong>TMT Steel</strong>
+                                </span>
+                            </label>
+                            <label class="material-checkbox-card">
+                                <input type="checkbox" name="materials" value="cement" checked>
+                                <span class="checkbox-inner">
+                                    <i data-lucide="box"></i>
+                                    <strong>Cement</strong>
+                                </span>
+                            </label>
+                            <label class="material-checkbox-card">
+                                <input type="checkbox" name="materials" value="bricks" checked>
+                                <span class="checkbox-inner">
+                                    <i data-lucide="layout-grid"></i>
+                                    <strong>Bricks</strong>
+                                </span>
+                            </label>
+                            <label class="material-checkbox-card">
+                                <input type="checkbox" name="materials" value="concrete" checked>
+                                <span class="checkbox-inner">
+                                    <i data-lucide="anvil"></i>
+                                    <strong>Mix concrete</strong>
+                                </span>
+                            </label>
+                            <label class="material-checkbox-card">
+                                <input type="checkbox" name="materials" value="electrical" checked>
+                                <span class="checkbox-inner">
+                                    <i data-lucide="zap"></i>
+                                    <strong>Electrical Wiring</strong>
+                                </span>
+                            </label>
+                            <label class="material-checkbox-card">
+                                <input type="checkbox" name="materials" value="plumbing" checked>
+                                <span class="checkbox-inner">
+                                    <i data-lucide="droplet"></i>
+                                    <strong>Plumbing</strong>
+                                </span>
+                            </label>
+                            <label class="material-checkbox-card">
+                                <input type="checkbox" name="materials" value="flooring" checked>
+                                <span class="checkbox-inner">
+                                    <i data-lucide="grid"></i>
+                                    <strong>Flooring</strong>
+                                </span>
+                            </label>
+                            <label class="material-checkbox-card">
+                                <input type="checkbox" name="materials" value="doors" checked>
+                                <span class="checkbox-inner">
+                                    <i data-lucide="door-closed"></i>
+                                    <strong>Doors</strong>
+                                </span>
+                            </label>
+                            <label class="material-checkbox-card">
+                                <input type="checkbox" name="materials" value="windows" checked>
+                                <span class="checkbox-inner">
+                                    <i data-lucide="sidebar"></i>
+                                    <strong>Windows</strong>
+                                </span>
+                            </label>
+                            <label class="material-checkbox-card">
+                                <input type="checkbox" name="materials" value="wall_finishes" checked>
+                                <span class="checkbox-inner">
+                                    <i data-lucide="brush"></i>
+                                    <strong>Wall finishes</strong>
+                                </span>
+                            </label>
+                            <label class="material-checkbox-card">
+                                <input type="checkbox" name="materials" value="handrails" checked>
+                                <span class="checkbox-inner">
+                                    <i data-lucide="chevrons-right-left"></i>
+                                    <strong>Handrails</strong>
+                                </span>
+                            </label>
+                        </div>
+                        <div class="step-actions">
+                            <button class="btn btn--outline prev-step-btn" data-prev="1"><i data-lucide="arrow-left"></i> Back</button>
+                            <button class="btn btn--primary next-step-btn" data-next="3">Next Step <i data-lucide="arrow-right"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Custom Add-on Solutions -->
+                    <div class="calc-step-pane" id="step-pane-3">
+                        <h3>Custom Technical Solutions</h3>
+                        <p class="step-desc">Select premium engineering solutions for structural longevity.</p>
+                        
+                        <div class="custom-solutions-wrapper">
+                            <div class="custom-solution-row">
+                                <div class="solution-info">
+                                    <h4>Use Fly Ash Bricks?</h4>
+                                    <p>Eco-friendly, highly uniform size, saves wall plastering mortar cost.</p>
+                                </div>
+                                <div class="toggle-group">
+                                    <label class="toggle-btn">
+                                        <input type="radio" name="fly_ash" value="yes" checked>
+                                        <span>Yes</span>
+                                    </label>
+                                    <label class="toggle-btn">
+                                        <input type="radio" name="fly_ash" value="no">
+                                        <span>No</span>
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <div class="custom-solution-row">
+                                <div class="solution-info">
+                                    <h4>Water Proofing Solution</h4>
+                                    <p>Roof, washrooms, and foundation waterproof barriers to protect wall finishes.</p>
+                                </div>
+                                <div class="toggle-group">
+                                    <label class="toggle-btn">
+                                        <input type="radio" name="waterproofing" value="yes" checked>
+                                        <span>Yes</span>
+                                    </label>
+                                    <label class="toggle-btn">
+                                        <input type="radio" name="waterproofing" value="no">
+                                        <span>No</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="custom-solution-row">
+                                <div class="solution-info">
+                                    <h4>Anti-Termite Treatment</h4>
+                                    <p>Soil chemical treatment at foundation levels to prevent future pest ingress.</p>
+                                </div>
+                                <div class="toggle-group">
+                                    <label class="toggle-btn">
+                                        <input type="radio" name="termite" value="yes" checked>
+                                        <span>Yes</span>
+                                    </label>
+                                    <label class="toggle-btn">
+                                        <input type="radio" name="termite" value="no">
+                                        <span>No</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="step-actions">
+                            <button class="btn btn--outline prev-step-btn" data-prev="2"><i data-lucide="arrow-left"></i> Back</button>
+                            <button class="btn btn--primary next-step-btn" data-next="4">Next Step <i data-lucide="arrow-right"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Step 4: Size & Location Details -->
+                    <div class="calc-step-pane" id="step-pane-4">
+                        <h3>Project Size & Location</h3>
+                        <p class="step-desc">Provide layout sizes and construction area parameters.</p>
+                        
+                        <div class="calc-inputs-form">
+                            <div class="form__group">
+                                <label for="calc-location">Location in Rajasthan</label>
+                                <select id="calc-location" name="location">
+                                    <option value="jaipur" selected>Jaipur</option>
+                                    <option value="bikaner">Bikaner</option>
+                                    <option value="jodhpur">Jodhpur</option>
+                                    <option value="ajmer">Ajmer</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="calc-area">Total Built-up Area (Sq.ft.)</label>
+                                <div class="range-slider-wrapper">
+                                    <input type="range" id="calc-area-range" min="500" max="10000" step="100" value="2000">
+                                    <div class="range-value-input">
+                                        <input type="number" id="calc-area-val" min="500" max="10000" value="2000"> <span>Sq.ft.</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form__group">
+                                <label for="calc-floors">Number of Floors</label>
+                                <select id="calc-floors" name="floors">
+                                    <option value="1">Ground Floor (G)</option>
+                                    <option value="2" selected>Ground + 1st Floor (G+1)</option>
+                                    <option value="3">Ground + 2nd Floor (G+2)</option>
+                                    <option value="4">Ground + 3rd Floor (G+3)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="step-actions">
+                            <button class="btn btn--outline prev-step-btn" data-prev="3"><i data-lucide="arrow-left"></i> Back</button>
+                            <button class="btn btn--primary calculate-btn">Calculate Estimate <i data-lucide="chevron-right"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Step 5: Cost Breakdown Results -->
+                    <div class="calc-step-pane" id="step-pane-5">
+                        <h3>Your Instant Cost Breakup</h3>
+                        <p class="step-desc">Estimates are based on standard material indices and current labor rates in Jaipur.</p>
+
+                        <div class="estimate-results-box">
+                            <div class="result-inputs-summary">
+                                <p>Inputs: <strong id="summary-area">2000</strong> Sq.ft. | <strong id="summary-floors">G+1</strong> Floors | Location: <strong id="summary-location">Jaipur</strong></p>
+                            </div>
+                            
+                            <div class="result-totals">
+                                <span>Total Estimated Cost</span>
+                                <div class="total-price">₹ <span id="val-total-cost">34,00,000</span></div>
+                                <span class="approx-tag">Approximate Total Price</span>
+                            </div>
+
+                            <div class="breakdown-rows">
+                                <div class="breakdown-row">
+                                    <span><i data-lucide="package" style="color:var(--accent);"></i> Material cost</span>
+                                    <span class="breakdown-price" id="val-material-cost">₹ 20,40,000</span>
+                                </div>
+                                <div class="breakdown-row">
+                                    <span><i data-lucide="users" style="color:var(--accent);"></i> Labour charges</span>
+                                    <span class="breakdown-price" id="val-labour-cost">₹ 10,20,000</span>
+                                </div>
+                                <div class="breakdown-row">
+                                    <span><i data-lucide="trending-up" style="color:var(--accent);"></i> Design & management charges (15%)</span>
+                                    <span class="breakdown-price" id="val-mgmt-cost">₹ 3,40,000</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Callback Form -->
+                        <div class="callback-section">
+                            <h4>Want a personalised, project-specific estimate?</h4>
+                            <p>Get a detailed item-wise bill of quantities (BOQ) with customized recommendations from our expert structural engineer for FREE.</p>
+                            
+                            <form class="callback-form" id="calc-callback-form">
+                                <div class="form__row">
+                                    <div class="form__group">
+                                        <input type="text" id="calc-cb-name" placeholder="Write your name" required>
+                                    </div>
+                                    <div class="form__group">
+                                        <input type="tel" id="calc-cb-phone" placeholder="+91 Add your phone number" required>
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn btn--primary btn--full">
+                                    Book FREE Consultation
+                                    <i data-lucide="calendar"></i>
+                                </button>
+                            </form>
+                        </div>
+
+                        <div class="step-actions" style="margin-top:30px;">
+                            <button class="btn btn--outline prev-step-btn" data-prev="4"><i data-lucide="arrow-left"></i> Recalculate</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- calculator details section -->
+            <div class="calculator-info-grid section" style="padding-bottom:0;">
+                <div class="section__header">
+                    <div class="section__label"><span class="label-line"></span>Accuracy</div>
+                    <h2>Why Our Estimates Are More Accurate</h2>
+                    <p class="section__subtitle">Our calculator isn't guesswork—it's powered by real data from thousands of projects across Rajasthan.</p>
+                </div>
+                <div class="why-us__grid">
+                    <div class="why-us__card">
+                        <div class="why-us__card-icon"><i data-lucide="database"></i></div>
+                        <h3>Real Market Rates</h3>
+                        <p>Updated daily with local market trends and steel/cement price changes in Jaipur.</p>
+                    </div>
+                    <div class="why-us__card">
+                        <div class="why-us__card-icon"><i data-lucide="truck"></i></div>
+                        <h3>Material Availability</h3>
+                        <p>Adjusts estimations based on seasonal availability and logistics procurement costs.</p>
+                    </div>
+                    <div class="why-us__card">
+                        <div class="why-us__card-icon"><i data-lucide="layout"></i></div>
+                        <h3>Rajasthan Patterns</h3>
+                        <p>Fine-tuned specifically for local municipal bylaws, soil parameters, and local construction norms.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="footer">
+        <div class="container footer__inner">
+            <div class="footer__brand">
+                <a href="#" class="header__logo">
+                    <img src="img/logo-rcb.png" alt="Logo" class="logo-img">
+                    <span class="logo-text">Real Capital Builders</span>
+                </a>
+                <p class="footer__desc">
+                    Architectural design-based construction company in Jaipur, Rajasthan. Making homebuilding hassle-free since 2016.
+                </p>
+            </div>
+            <div class="footer__links">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="portfolio.html?filter=architecture">Architecture</a></li>
+                    <li><a href="portfolio.html?filter=interior">Interior design</a></li>
+                    <li><a href="portfolio.html?filter=residential">Residencial design</a></li>
+                    <li><a href="portfolio.html?filter=commercial">Commercial Design</a></li>
+                </ul>
+            </div>
+            <div class="footer__links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="calculator.html">Cost Calculator</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer__contact">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li><i data-lucide="phone"></i><a href="tel:+919057344344">+91 9057344344</a></li>
+                    <li><i data-lucide="mail"></i><a href="mailto:info@realcapitalbuilders.com">info@realcapitalbuilders.com</a></li>
+                    <li><i data-lucide="map-pin"></i><span>Choudhary Complex, Loha Mandi, Jaipur 302013</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container footer__bottom-inner">
+                <p>&copy; 2024 Real Capital Builders. All Rights Reserved.</p>
+                <div class="footer__policy-links">
+                    <a href="privacy-policy.html">Privacy Policy</a> | 
+                    <a href="terms-conditions.html">Terms & conditions</a> | 
+                    <a href="faqs.html">FAQs</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS files -->
+    <script src="js/main.js"></script>
+    <script>
+        // Interactive calculator logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const nextBtns = document.querySelectorAll('.next-step-btn');
+            const prevBtns = document.querySelectorAll('.prev-step-btn');
+            const panes = document.querySelectorAll('.calc-step-pane');
+            const progressSteps = document.querySelectorAll('.progress-step');
+            
+            // Sync slider and input value
+            const areaRange = document.getElementById('calc-area-range');
+            const areaVal = document.getElementById('calc-area-val');
+            
+            if (areaRange && areaVal) {
+                areaRange.addEventListener('input', () => {
+                    areaVal.value = areaRange.value;
+                });
+                areaVal.addEventListener('change', () => {
+                    if (areaVal.value < 500) areaVal.value = 500;
+                    if (areaVal.value > 10000) areaVal.value = 10000;
+                    areaRange.value = areaVal.value;
+                });
+            }
+
+            // Step Navigation
+            nextBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const nextStep = btn.getAttribute('data-next');
+                    goToStep(nextStep);
+                });
+            });
+
+            prevBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const prevStep = btn.getAttribute('data-prev');
+                    goToStep(prevStep);
+                });
+            });
+
+            function goToStep(stepNum) {
+                panes.forEach(pane => pane.classList.remove('active'));
+                document.getElementById(`step-pane-${stepNum}`).classList.add('active');
+                
+                progressSteps.forEach(step => {
+                    const s = parseInt(step.getAttribute('data-step'), 10);
+                    if (s <= parseInt(stepNum, 10)) {
+                        step.classList.add('active');
+                    } else {
+                        step.classList.remove('active');
+                    }
+                });
+            }
+
+            // Calculate Button Trigger
+            const calculateBtn = document.querySelector('.calculate-btn');
+            if (calculateBtn) {
+                calculateBtn.addEventListener('click', () => {
+                    const areaValue = parseInt(areaVal.value, 10);
+                    const floorSelect = document.getElementById('calc-floors');
+                    const floors = parseInt(floorSelect.value, 10);
+                    const location = document.getElementById('calc-location').value;
+                    
+                    // Simple rate calculation standard: G=1700/sqft, G+1=1600/sqft, etc.
+                    let rate = 1600; 
+                    if (floors === 1) rate = 1750;
+                    if (floors === 3) rate = 1550;
+                    if (floors === 4) rate = 1500;
+
+                    // Brands multiplier
+                    const brand = document.querySelector('input[name="cement_brand"]:checked').value;
+                    let brandMult = 1.0;
+                    if (brand === 'Ultratech') brandMult = 1.05;
+                    if (brand === 'Ambuja') brandMult = 1.03;
+                    if (brand === 'ACC') brandMult = 1.02;
+
+                    // Materials checkboxes count modifier
+                    const materialCheckboxes = document.querySelectorAll('input[name="materials"]:checked');
+                    const materialRatio = materialCheckboxes.length / 11;
+
+                    // Addons cost
+                    let addonCost = 0;
+                    const flyAsh = document.querySelector('input[name="fly_ash"]:checked').value;
+                    const waterproofing = document.querySelector('input[name="waterproofing"]:checked').value;
+                    const termite = document.querySelector('input[name="termite"]:checked').value;
+
+                    if (flyAsh === 'yes') addonCost += (areaValue * 15);
+                    if (waterproofing === 'yes') addonCost += (areaValue * 45);
+                    if (termite === 'yes') addonCost += (areaValue * 25);
+
+                    // Total Calculation
+                    const totalCostBase = areaValue * rate * brandMult * materialRatio + addonCost;
+                    const totalCost = Math.round(totalCostBase);
+
+                    // Breakdowns
+                    const materialCost = Math.round(totalCost * 0.6);
+                    const labourCost = Math.round(totalCost * 0.3);
+                    const mgmtCost = Math.round(totalCost * 0.1);
+
+                    // DOM updates
+                    document.getElementById('summary-area').textContent = areaValue;
+                    document.getElementById('summary-floors').textContent = floorSelect.options[floorSelect.selectedIndex].text.split(' ')[0];
+                    document.getElementById('summary-location').textContent = location.toUpperCase();
+
+                    document.getElementById('val-total-cost').textContent = totalCost.toLocaleString('en-IN');
+                    document.getElementById('val-material-cost').textContent = '₹ ' + materialCost.toLocaleString('en-IN');
+                    document.getElementById('val-labour-cost').textContent = '₹ ' + labourCost.toLocaleString('en-IN');
+                    document.getElementById('val-mgmt-cost').textContent = '₹ ' + mgmtCost.toLocaleString('en-IN');
+
+                    goToStep(5);
+                });
+            }
+
+            // Callback consultation form
+            const cbForm = document.getElementById('calc-callback-form');
+            if (cbForm) {
+                cbForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const name = document.getElementById('calc-cb-name').value.trim();
+                    const phone = document.getElementById('calc-cb-phone').value.trim();
+                    alert(`Thank you, ${name}! We have received your query for estimation consultation. Real Capital Builders will call you back on ${phone} within 2 working days.`);
+                    cbForm.reset();
+                });
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Real Capital Builders Jaipur</title>
+    <meta name="description" content="Get in touch with Real Capital Builders. Call enquiry, maintenance, or send your construction requirements for a callback.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css?v=6">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="index.html" class="header__logo">
+                <img src="img/logo-rcb.png" alt="Logo" class="logo-img">
+                <span class="logo-text">Real Capital Builders</span>
+            </a>
+            <nav class="header__nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Home</a></li>
+                    <li><a href="about.html" class="nav__link">About Us</a></li>
+                    <li><a href="portfolio.html" class="nav__link">All Properties</a></li>
+                    <li><a href="calculator.html" class="nav__link nav__link--new">Cost Calculator</a></li>
+                    <li><a href="contact.html" class="nav__link active">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="calculator.html" class="btn btn--primary header__cta">Book Free Consultation</a>
+            <button class="header__menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+                <i data-lucide="menu" class="menu-icon"></i>
+                <i data-lucide="x" class="close-icon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- CONTACT BANNER -->
+    <section class="section section--dark" style="padding-top:140px; padding-bottom:60px;">
+        <div class="container text-center">
+            <div class="section__label reveal"><span class="label-line"></span>Reach Out</div>
+            <h1 class="section__title reveal">Get in touch with <span class="text-accent">us</span></h1>
+            <p class="section__subtitle reveal">Real Capital Builders serves you focused and extremely tailored solutions to fit your budget, needs, and aesthetic preferences.</p>
+        </div>
+    </section>
+
+    <!-- CONTACT FORM & INFO -->
+    <section class="section">
+        <div class="container contact__inner">
+            <div class="contact__info">
+                <h3 style="font-family:var(--font-heading); font-size:24px; margin-bottom:16px; color:var(--dark);">Contact Information</h3>
+                <p class="about__text">Unsure of what you desire or need in your space? Get in touch with us and we will help you choose from endless possibilities. Our technical engineers are ready to guide you.</p>
+                
+                <div class="contact__details" style="margin-top:40px;">
+                    <div class="contact__detail">
+                        <div class="contact__detail-icon"><i data-lucide="phone"></i></div>
+                        <div>
+                            <h4>Phone Number</h4>
+                            <p>Enquiry: <a href="tel:+919057344344" style="color:var(--accent-dark); font-weight:600;">+91 9057344344</a></p>
+                            <p>Maintenance: <a href="tel:+919057909990" style="color:var(--accent-dark); font-weight:600;">+91 9057909990</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact__detail">
+                        <div class="contact__detail-icon"><i data-lucide="mail"></i></div>
+                        <div>
+                            <h4>Email us</h4>
+                            <p><a href="mailto:info@realcapitalbuilders.com" style="color:var(--accent-dark); font-weight:600;">info@realcapitalbuilders.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact__detail">
+                        <div class="contact__detail-icon"><i data-lucide="map-pin"></i></div>
+                        <div>
+                            <h4>Office Location</h4>
+                            <p>Choudhary Complex, New Loha Mandi Road, Loha Mandi, Jaipur, Rajasthan 302013</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact__form-wrapper">
+                <form class="contact__form" id="contact-page-form">
+                    <h3>Send us your enquiry</h3>
+                    <p style="font-size:14px; color:var(--gray-500); margin-bottom:20px;">We'll call you back within 2 working days!</p>
+                    
+                    <div class="form__group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" placeholder="Write your name" required>
+                    </div>
+                    
+                    <div class="form__row">
+                        <div class="form__group">
+                            <label for="phone">Phone number</label>
+                            <input type="tel" id="phone" placeholder="+91 Add your phone number" required>
+                        </div>
+                        <div class="form__group">
+                            <label for="service">Required Service</label>
+                            <select id="service" required>
+                                <option value="" disabled selected>Select service</option>
+                                <option value="home-design">Home Design & Construction</option>
+                                <option value="interior">Interior design</option>
+                                <option value="commercial">Commercial design</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form__group">
+                        <label for="message">Write your message</label>
+                        <textarea id="message" rows="4" placeholder="Write your message (e.g. area size, location, floors)"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn--primary btn--full">
+                        Submit Enquiry
+                        <i data-lucide="send"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="contact__map" style="margin-top:60px;">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3557.5!2d75.7520295!3d26.993856!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396db3e1eca1cd47%3A0xa78513e42cc861ef!2sReal%20Capital%20Builders%20-%20Construction%20Company%20in%20Jaipur!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Real Capital Builders Google Map"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="footer">
+        <div class="container footer__inner">
+            <div class="footer__brand">
+                <a href="#" class="header__logo">
+                    <img src="img/logo-rcb.png" alt="Logo" class="logo-img">
+                    <span class="logo-text">Real Capital Builders</span>
+                </a>
+                <p class="footer__desc">
+                    Architectural design-based construction company in Jaipur, Rajasthan. Making homebuilding hassle-free since 2016.
+                </p>
+            </div>
+            <div class="footer__links">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="portfolio.html?filter=architecture">Architecture</a></li>
+                    <li><a href="portfolio.html?filter=interior">Interior design</a></li>
+                    <li><a href="portfolio.html?filter=residential">Residencial design</a></li>
+                    <li><a href="portfolio.html?filter=commercial">Commercial Design</a></li>
+                </ul>
+            </div>
+            <div class="footer__links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="calculator.html">Cost Calculator</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer__contact">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li><i data-lucide="phone"></i><a href="tel:+919057344344">+91 9057344344</a></li>
+                    <li><i data-lucide="mail"></i><a href="mailto:info@realcapitalbuilders.com">info@realcapitalbuilders.com</a></li>
+                    <li><i data-lucide="map-pin"></i><span>Choudhary Complex, Loha Mandi, Jaipur 302013</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container footer__bottom-inner">
+                <p>&copy; 2024 Real Capital Builders. All Rights Reserved.</p>
+                <div class="footer__policy-links">
+                    <a href="privacy-policy.html">Privacy Policy</a> | 
+                    <a href="terms-conditions.html">Terms & conditions</a> | 
+                    <a href="faqs.html">FAQs</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('contact-page-form');
+            if (form) {
+                form.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const name = form.querySelector('input[type="text"]').value;
+                    const phone = form.querySelector('input[type="tel"]').value;
+                    alert(`Thank you, ${name}! Your callback request has been sent. Our team will contact you at ${phone} within 2 working days.`);
+                    form.reset();
+                });
+            }
+        });
+    </script>
+</body>
+</html>
